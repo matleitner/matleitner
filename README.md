@@ -28,17 +28,9 @@
 </div>
 
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/bablubambal/All_logo_and_pictures/1ac69ce5fbc389725f16f989fa53c62d6e1b4883/programming%20languages/c.svg" height="40" alt="C logo" />
-  <img src="https://raw.githubusercontent.com/bablubambal/All_logo_and_pictures/1ac69ce5fbc389725f16f989fa53c62d6e1b4883/programming%20languages/python.svg" height="40" alt="python logo" />
-  <img src="https://raw.githubusercontent.com/github/explore/main/topics/assembly/assembly.png" height="35">
-  <img src="https://raw.githubusercontent.com/bablubambal/All_logo_and_pictures/1ac69ce5fbc389725f16f989fa53c62d6e1b4883/programming%20languages/c%2B%2B.svg" height="40" alt="C++" />
-  <img src="https://avatars.githubusercontent.com/u/21169439?s=200&v=4" height="35">
-  <img src="https://raw.githubusercontent.com/bablubambal/All_logo_and_pictures/1ac69ce5fbc389725f16f989fa53c62d6e1b4883/programming%20languages/java.svg" height="40" alt="java" />
-  <img src="https://raw.githubusercontent.com/bablubambal/All_logo_and_pictures/1ac69ce5fbc389725f16f989fa53c62d6e1b4883/programming%20languages/javascript.svg" height="35" alt="js" />
-  <img src="https://raw.githubusercontent.com/bablubambal/All_logo_and_pictures/1ac69ce5fbc389725f16f989fa53c62d6e1b4883/social%20icons/html5.svg" alt="Html" height="30"  />
-<img src="https://raw.githubusercontent.com/bablubambal/All_logo_and_pictures/1ac69ce5fbc389725f16f989fa53c62d6e1b4883/social%20icons/css3.svg" alt="CSS" height="30"/>
-</div>
+<p align="center">
+    <img src="https://skillicons.dev/icons?i=cpp,c,py,java,nextjs,js,html,css,git,docker,neovim,vim" />
+</p>
 
 
 <br>
